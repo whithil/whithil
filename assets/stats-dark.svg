@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 195" width="440" height="195" role="img" aria-label="Whithil GitHub Overview">
+  <defs>
+    <linearGradient id="stats-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="stats-bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <clipPath id="stats-clip-dark">
+      <rect x="0.5" y="0.5" width="439" height="194" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#stats-clip-dark)">
+    <rect width="440" height="195" fill="url(#stats-bg-dark)" />
+    <rect x="0" y="0" width="440" height="3" fill="url(#stats-bar-dark)" />
+    <text x="22" y="34" class="sans" font-size="15" font-weight="700" fill="#f0f6fc">GitHub Overview</text>
+    <text x="418" y="34" text-anchor="end" class="mono" font-size="11" fill="#8b949e">since 2016</text>
+    <line x1="22" y1="45" x2="418" y2="45" stroke="#21262d" stroke-width="1" />
+  <g transform="translate(22, 58)">
+    <rect x="0" y="0" width="192" height="34" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <circle cx="13" cy="17" r="3.5" fill="#f97316" />
+    <text x="24" y="21" class="sans" font-size="11.5" fill="#8b949e">Public Repos</text>
+    <text x="180" y="21" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f0f6fc">8</text>
+  </g>
+  <g transform="translate(226, 58)">
+    <rect x="0" y="0" width="192" height="34" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <circle cx="13" cy="17" r="3.5" fill="#38bdf8" />
+    <text x="24" y="21" class="sans" font-size="11.5" fill="#8b949e">Releases Shipped</text>
+    <text x="180" y="21" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f0f6fc">4</text>
+  </g>
+  <g transform="translate(22, 100)">
+    <rect x="0" y="0" width="192" height="34" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <circle cx="13" cy="17" r="3.5" fill="#a78bfa" />
+    <text x="24" y="21" class="sans" font-size="11.5" fill="#8b949e">Contributions (1Y)</text>
+    <text x="180" y="21" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f0f6fc">289</text>
+  </g>
+  <g transform="translate(226, 100)">
+    <rect x="0" y="0" width="192" height="34" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <circle cx="13" cy="17" r="3.5" fill="#38bdf8" />
+    <text x="24" y="21" class="sans" font-size="11.5" fill="#8b949e">Commits &amp; PRs</text>
+    <text x="180" y="21" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f0f6fc">100</text>
+  </g>
+  <g transform="translate(22, 142)">
+    <rect x="0" y="0" width="192" height="34" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <circle cx="13" cy="17" r="3.5" fill="#f97316" />
+    <text x="24" y="21" class="sans" font-size="11.5" fill="#8b949e">Best / Cur Streak</text>
+    <text x="180" y="21" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f0f6fc">6d / 1d</text>
+  </g>
+  <g transform="translate(226, 142)">
+    <rect x="0" y="0" width="192" height="34" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <circle cx="13" cy="17" r="3.5" fill="#a78bfa" />
+    <text x="24" y="21" class="sans" font-size="11.5" fill="#8b949e">Stars / Forks</text>
+    <text x="180" y="21" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f0f6fc">1 / 1</text>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="194" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1" />
+</svg>
